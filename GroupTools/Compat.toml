@@ -1,2 +1,8 @@
-["0"]
+["0-0.7.0"]
 julia = "1"
+
+["0.7.1-0"]
+LinearAlgebra = "1"
+LinearAlgebraX = "0.2"
+MathExpr = "0.1"
+julia = "1.10.0-1"
