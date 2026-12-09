@@ -1,2 +1,12 @@
-["0.6"]
+["0.6-0.6.5"]
 julia = "1"
+
+["0.6.6-0"]
+CodecXz = "0.7"
+DataStructures = "0.18-0.19"
+Dates = "1"
+JSON = ["0.21", "1"]
+LinearAlgebra = "1"
+Printf = "1"
+ProgressMeter = "1"
+julia = "1.10.0-1"

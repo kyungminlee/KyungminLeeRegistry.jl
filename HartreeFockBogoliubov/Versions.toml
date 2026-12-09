@@ -43,14 +43,17 @@ git-tree-sha1 = "17730d2e182fdc3a6d382224f0b5f9c783300453"
 ["0.5.4"]
 git-tree-sha1 = "16aa035a8230afcd781f5d191c49e90c1563cd17"
 
-["0.6.3"]
-git-tree-sha1 = "8699e83598fcca67694e1802d5338c6ab9803c5b"
-
 ["0.6.3-1"]
 git-tree-sha1 = "3b7bded8116687048daec7d6f85e584f95bb56d1"
+
+["0.6.3"]
+git-tree-sha1 = "8699e83598fcca67694e1802d5338c6ab9803c5b"
 
 ["0.6.4"]
 git-tree-sha1 = "d75ee49ae82bef7257ac9833adb1f739450e04b5"
 
 ["0.6.5"]
 git-tree-sha1 = "2670c10e401d7e7df835cc0ae8cb370921fd1f05"
+
+["0.6.6"]
+git-tree-sha1 = "8f4c3a12939980cdbc3911918b5ecfd042b39d8b"
