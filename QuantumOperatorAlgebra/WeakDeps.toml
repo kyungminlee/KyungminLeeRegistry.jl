@@ -1,3 +1,6 @@
 [0]
 HartreeFockBogoliubov = "804d6816-852b-11e8-156d-fdb6b2597e74"
 QuantumHamiltonianParticle = "e0af54e9-8e56-4866-a784-1fe532970838"
+
+["0.2-0"]
+QuantumHamiltonian = "ca2024c7-d5ca-47dc-aafc-db87cbdab76e"
