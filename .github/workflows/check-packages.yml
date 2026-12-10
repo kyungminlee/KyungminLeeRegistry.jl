@@ -10,10 +10,10 @@ jobs:
   check-packages:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      - uses: julia-actions/setup-julia@v1
+      - uses: actions/checkout@v4
+      - uses: julia-actions/setup-julia@v2
         with:
-          version: "1.6"
+          version: "lts"
       - run: julia -e "using Pkg; Pkg.update()"
       - run: julia -e "using Pkg; Pkg.Registry.add(RegistrySpec(url=\"https://github.com/kyungminlee/KyungminLeeRegistry.jl.git\"))"
       - run: julia -e "using Pkg; Pkg.add(\"TOML\")"
