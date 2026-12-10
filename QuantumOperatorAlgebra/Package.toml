@@ -1,0 +1,4 @@
+name = "QuantumOperatorAlgebra"
+uuid = "7ebebaeb-60b6-4cd3-ab7a-8a5a5448160a"
+author = "Kyungmin Lee"
+repo = "https://github.com/kyungminlee/QuantumOperatorAlgebra.jl.git"

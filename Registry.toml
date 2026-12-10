@@ -12,3 +12,4 @@ fdaa9585-3dec-4727-b9cf-4a8cf08d7ff9 = { name = "GroupTools", path = "GroupTools
 ca2024c7-d5ca-47dc-aafc-db87cbdab76e = { name = "QuantumHamiltonian", path = "QuantumHamiltonian" }
 e0af54e9-8e56-4866-a784-1fe532970838 = { name = "QuantumHamiltonianParticle", path = "QuantumHamiltonianParticle" }
 3017c631-05ab-49d4-ba00-44a31b8d5f6d = { name = "FiniteTemperatureLanczos", path="FiniteTemperatureLanczos" }
+7ebebaeb-60b6-4cd3-ab7a-8a5a5448160a = { name = "QuantumOperatorAlgebra", path = "QuantumOperatorAlgebra" }
