@@ -18,5 +18,8 @@ LatticeTools = "0.11-0.12"
 ["0.1.14-0"]
 LatticeTools = "0.11-0.13"
 
-["0.1.13-0"]
+["0.1.13-0.1"]
 QuantumHamiltonian = "0.18-0.19"
+
+["0.2-0"]
+QuantumHamiltonian = "0.20"
