@@ -19,5 +19,8 @@ QuantumHamiltonianParticle = "0.2"
 ["0.3.0"]
 HartreeFockBogoliubov = ["0.6.7-0.6", "0.7"]
 
-["0.3.1-0"]
+["0.3.1"]
 HartreeFockBogoliubov = "0.7.1-0.7"
+
+["0.3.2-0"]
+HartreeFockBogoliubov = "0.9"
